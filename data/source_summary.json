@@ -1,0 +1,19 @@
+{
+  "totalSamples": 12641,
+  "realSamples": 6027,
+  "fakeSamples": 6614,
+  "sources": {
+    "reddit": {
+      "real": 3920,
+      "fake": 5542
+    },
+    "twitter": {
+      "real": 2056,
+      "fake": 449
+    },
+    "fakenewsnet": {
+      "real": 51,
+      "fake": 623
+    }
+  }
+}
